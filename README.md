@@ -106,15 +106,19 @@ The indexed submission advice contains guide links, not the full linked guides.
 The system must not confirm personal approvals, course-specific AI permissions
 or individual subject exemptions from these general sources.
 
-## Submission completion
+## Submission status
 
-Enter the student's name and number in the report, slides and AI declaration.
-The project repository has been created and its URL added to the report.
-Confirm that the assessor can access this private repository. Do not upload model caches to GitHub.
-Complete the slide reflection after actual peer presentation feedback. No peer
-feedback currently exists. Review the AI-generated materials, verify references,
-practise the demo and timing, and keep the declaration and prompt history with
-the submission. The preparation package has not been submitted to LearnJCU.
+The local report, presentation and AI declaration contain the identity verified
+from LearnJCU. Personal identity fields are omitted from the report source in
+this repository. The actual repository URL is included in the local report.
+The repository remains private; the student asked not to send the assessor
+invitation at this stage. Assessor access has therefore not been granted.
+
+Peer presentation feedback has not been received. The slides state this and
+separately discuss a technical reflection supported by benchmark evidence.
+That technical reflection does not fulfil the requirement to respond to real
+peer feedback. Independent student review and the oral presentation remain
+necessary. No materials have been submitted to LearnJCU.
 
 ## Ownership
 
