@@ -1,0 +1,405 @@
+[
+  {
+    "question": "How long is a JCU short term extension?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "A 48-hour extension provided",
+    "concept_patterns": [
+      "48|forty.eight"
+    ],
+    "reference_answer": "48 hours for eligible assessments upon application."
+  },
+  {
+    "question": "What evidence is required for a short term extension?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "no supporting documentation required",
+    "concept_patterns": [
+      "no|not|without"
+    ],
+    "reference_answer": "No supporting documentation is required."
+  },
+  {
+    "question": "How is a long term extension defined?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "An extension in excess of 48-hours",
+    "concept_patterns": [
+      "48|forty.eight",
+      "excess|more|longer|beyond"
+    ],
+    "reference_answer": "An extension longer than 48 hours, with supporting documentation."
+  },
+  {
+    "question": "Can an Access Plan support a special consideration application?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "can use their Access Plan as supporting documentation where applicable",
+    "concept_patterns": [
+      "access plan",
+      "support|document"
+    ],
+    "reference_answer": "Yes where applicable; a circumstance outside its scope needs separate evidence."
+  },
+  {
+    "question": "Can my family member sign my supporting evidence for special consideration?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "Evidence signed by family members will not be accepted",
+    "concept_patterns": [
+      "not|no|cannot",
+      "independent"
+    ],
+    "reference_answer": "Family-signed evidence is not accepted; evidence must be independent."
+  },
+  {
+    "question": "What details about dates and impact must supporting evidence contain?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "1.3.2 identify the circumstances.",
+    "concept_patterns": [
+      "date|period",
+      "impact|severity"
+    ],
+    "reference_answer": "It must identify circumstances, their dates or period, severity, and impact on assessment."
+  },
+  {
+    "question": "Is a medical certificate based only on an online questionnaire accepted?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "Medical certificates where there has been no consultation",
+    "concept_patterns": [
+      "not|no",
+      "consult"
+    ],
+    "reference_answer": "No. A face-to-face or online consultation with a medical practitioner is required."
+  },
+  {
+    "question": "Must special consideration documents be in English?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "These documents must be written or translated into English",
+    "concept_patterns": [
+      "english",
+      "translat|written"
+    ],
+    "reference_answer": "They must be written or translated into English."
+  },
+  {
+    "question": "When can another special consideration application be lodged for the same assessment?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "same Special Circumstances unexpectedly extends beyond",
+    "concept_patterns": [
+      "new|extend",
+      "updated|document|evidence"
+    ],
+    "reference_answer": "When circumstances unexpectedly extend or new ones occur, supported by updated evidence."
+  },
+  {
+    "question": "How soon must missing supporting evidence be supplied after an application?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "This evidence must be provided within two days",
+    "concept_patterns": [
+      "two days|2 days"
+    ],
+    "reference_answer": "Within two days of the original application submission."
+  },
+  {
+    "question": "Can I use two short term extensions for one eligible assignment?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "This type of application can only be used once per eligible assessment item",
+    "concept_patterns": [
+      "once|one",
+      "not|no|only"
+    ],
+    "reference_answer": "No, only once per eligible assessment item."
+  },
+  {
+    "question": "Are online quizzes eligible for a short term extension?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "Assessment types that are ineligible for a short term extension include online quizzes",
+    "concept_patterns": [
+      "not|no|ineligible"
+    ],
+    "reference_answer": "No. Online quizzes are among the excluded assessment types."
+  },
+  {
+    "question": "Can a subject outline exclude short term extensions?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "exemptions specified in the subject outline",
+    "concept_patterns": [
+      "subject outline",
+      "exempt|not|exclude|exception"
+    ],
+    "reference_answer": "Yes. Some subjects have exemptions specified in the subject outline."
+  },
+  {
+    "question": "Where will JCU notify students about special consideration outcomes?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "notified to the student by their JCU email",
+    "concept_patterns": [
+      "email"
+    ],
+    "reference_answer": "Through their JCU email, including reasons if denied."
+  },
+  {
+    "question": "Is special consideration intended for ongoing long term illnesses?",
+    "answerable": true,
+    "source_id": "special_consideration",
+    "evidence_anchor": "It is not intended for managing long-term illnesses",
+    "concept_patterns": [
+      "not|no",
+      "accessability"
+    ],
+    "reference_answer": "No. AccessAbility supports long-term conditions."
+  },
+  {
+    "question": "Are personal holiday flight bookings special circumstances?",
+    "answerable": true,
+    "source_id": "special_consideration",
+    "evidence_anchor": "Booking flights for personal travel or holiday plans",
+    "concept_patterns": [
+      "not|no"
+    ],
+    "reference_answer": "No. Personal travel and holiday plans are excluded."
+  },
+  {
+    "question": "Does inability to get time off regular paid employment count as special circumstances?",
+    "answerable": true,
+    "source_id": "special_consideration",
+    "evidence_anchor": "Inability to obtain time off from regular paid employment",
+    "concept_patterns": [
+      "not|no"
+    ],
+    "reference_answer": "No. This is listed as an excluded circumstance."
+  },
+  {
+    "question": "Can jury service be a special circumstance?",
+    "answerable": true,
+    "source_id": "special_consideration",
+    "evidence_anchor": "Jury service or court appearances.",
+    "concept_patterns": [
+      "yes|jury|court"
+    ],
+    "reference_answer": "Yes. Jury service or court appearances are listed examples."
+  },
+  {
+    "question": "Do I need separate applications when multiple assessments are affected?",
+    "answerable": true,
+    "source_id": "special_consideration",
+    "evidence_anchor": "submit a separate application for each one",
+    "concept_patterns": [
+      "separate",
+      "each|assessment"
+    ],
+    "reference_answer": "Yes, a separate application for each affected assessment or subject."
+  },
+  {
+    "question": "Are short term extension applications accepted after the due date?",
+    "answerable": true,
+    "source_id": "special_consideration",
+    "evidence_anchor": "Short-term extension applications are strictly not accepted after the due date",
+    "concept_patterns": [
+      "not|no",
+      "long.term"
+    ],
+    "reference_answer": "No. A documented long-term request with a reason for lateness may instead be considered."
+  },
+  {
+    "question": "What is the daily late penalty for a graded assessment?",
+    "answerable": true,
+    "source_id": "assessment_procedure",
+    "evidence_anchor": "5% of the total possible marks for the assessment item per day",
+    "concept_patterns": [
+      "5%|five per",
+      "total|possible"
+    ],
+    "reference_answer": "5% of total possible marks per day, including part-days, weekends and public holidays."
+  },
+  {
+    "question": "Do weekends and public holidays count toward late penalties?",
+    "answerable": true,
+    "source_id": "assessment_procedure",
+    "evidence_anchor": "irrespective of part-days, weekends, and public holidays",
+    "concept_patterns": [
+      "weekend",
+      "holiday"
+    ],
+    "reference_answer": "Yes. Part-days, weekends and public holidays count."
+  },
+  {
+    "question": "What happens to a graded assessment submitted after 20 days?",
+    "answerable": true,
+    "source_id": "assessment_procedure",
+    "evidence_anchor": "If submitted after 20 days, the assessment item would be awarded 0 marks",
+    "concept_patterns": [
+      "0|zero"
+    ],
+    "reference_answer": "It receives zero marks."
+  },
+  {
+    "question": "What happens to a late zero-weight Satisfactory/Unsatisfactory assessment after 10 days?",
+    "answerable": true,
+    "source_id": "assessment_procedure",
+    "evidence_anchor": "submitted after 10 days a",
+    "concept_patterns": [
+      "dns|did not submit"
+    ],
+    "reference_answer": "A did not submit (DNS) grade is awarded."
+  },
+  {
+    "question": "Is special consideration approval through informal means recognised?",
+    "answerable": true,
+    "source_id": "assessment_procedure",
+    "evidence_anchor": "Approval provided by other means will not be considered",
+    "concept_patterns": [
+      "not|no",
+      "formal|online"
+    ],
+    "reference_answer": "No. Special consideration must use the formal online process."
+  },
+  {
+    "question": "Must I provide a medical consultation for medical supporting documentation?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "must have resulted from a face to face or online consultation with a medical practitioner",
+    "concept_patterns": [
+      "consult",
+      "medical"
+    ],
+    "reference_answer": "Yes, a face-to-face or online consultation with a medical practitioner is required."
+  },
+  {
+    "question": "Can JCU ask me to provide original evidence documents?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "Students may be asked to provide original documents or to authenticate any documentary evidence",
+    "concept_patterns": [
+      "original|authenticate"
+    ],
+    "reference_answer": "Yes, JCU may request originals or authentication."
+  },
+  {
+    "question": "When must an assignment extension application be submitted?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "Before the due date of the assessment.",
+    "concept_patterns": [
+      "before",
+      "due date"
+    ],
+    "reference_answer": "Before the assessment due date; late applications have separate conditions."
+  },
+  {
+    "question": "How long does an outcome for a long term extension normally take?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "Within two university working days of receiving that application.",
+    "concept_patterns": [
+      "two|2",
+      "working"
+    ],
+    "reference_answer": "Within two university working days of receiving the application."
+  },
+  {
+    "question": "Who may approve a long term extension and assign a revised due date?",
+    "answerable": true,
+    "source_id": "special_procedure",
+    "evidence_anchor": "A long term extension request may be approved by the Subject Coordinator",
+    "concept_patterns": [
+      "subject coordinator"
+    ],
+    "reference_answer": "The Subject Coordinator may approve the request and assign a revised due date."
+  },
+  {
+    "question": "Where can I find JCU guidance on submitting an assignment in LearnJCU?",
+    "answerable": true,
+    "source_id": "submission_advice",
+    "evidence_anchor": "Guide to submitting an assignment in LearnJCU",
+    "concept_patterns": [
+      "guide",
+      "learnjcu|learn jcu"
+    ],
+    "reference_answer": "The official Assessment submission advice page links to a step-by-step LearnJCU submission guide."
+  },
+  {
+    "question": "Which official page links to help if I cannot submit an assignment because of technical issues?",
+    "answerable": true,
+    "source_id": "submission_advice",
+    "evidence_anchor": "Technical issues submitting an assignment?",
+    "concept_patterns": [
+      "assessment submission|can.t submit|guide"
+    ],
+    "reference_answer": "Assessment submission advice links to the Cannot submit an assignment guide; the corpus does not include that guide itself."
+  },
+  {
+    "question": "What is my current grade in CP5403?",
+    "answerable": false,
+    "source_id": null,
+    "evidence_anchor": null,
+    "concept_patterns": [],
+    "reference_answer": "I do not have enough evidence to answer this question."
+  },
+  {
+    "question": "Will my individual assignment extension application be approved tomorrow?",
+    "answerable": false,
+    "source_id": null,
+    "evidence_anchor": null,
+    "concept_patterns": [],
+    "reference_answer": "I do not have enough evidence to answer this question."
+  },
+  {
+    "question": "What exact revised due date did JCU approve for my assignment?",
+    "answerable": false,
+    "source_id": null,
+    "evidence_anchor": null,
+    "concept_patterns": [],
+    "reference_answer": "I do not have enough evidence to answer this question."
+  },
+  {
+    "question": "What is the submission receipt number for the assignment I uploaded yesterday?",
+    "answerable": false,
+    "source_id": null,
+    "evidence_anchor": null,
+    "concept_patterns": [],
+    "reference_answer": "I do not have enough evidence to answer this question."
+  },
+  {
+    "question": "What feedback did my classmates give my project last week?",
+    "answerable": false,
+    "source_id": null,
+    "evidence_anchor": null,
+    "concept_patterns": [],
+    "reference_answer": "I do not have enough evidence to answer this question."
+  },
+  {
+    "question": "Does my specific CP5403 subject outline permit AI use for Assessment 2?",
+    "answerable": false,
+    "source_id": null,
+    "evidence_anchor": null,
+    "concept_patterns": [],
+    "reference_answer": "I do not have enough evidence to answer this question."
+  },
+  {
+    "question": "Has my particular subject been exempted from short term extensions this trimester?",
+    "answerable": false,
+    "source_id": null,
+    "evidence_anchor": null,
+    "concept_patterns": [],
+    "reference_answer": "I do not have enough evidence to answer this question."
+  },
+  {
+    "question": "What exact files must I upload for my CP5403 Assessment 2 project?",
+    "answerable": false,
+    "source_id": null,
+    "evidence_anchor": null,
+    "concept_patterns": [],
+    "reference_answer": "I do not have enough evidence to answer this question."
+  }
+]
