@@ -109,8 +109,8 @@ or individual subject exemptions from these general sources.
 ## Submission completion
 
 Enter the student's name and number in the report, slides and AI declaration.
-Create or authorise a GitHub repository, add its URL to the report and confirm
-that the assessor can access it. Do not upload model caches to GitHub.
+The project repository has been created and its URL added to the report.
+Confirm that the assessor can access this private repository. Do not upload model caches to GitHub.
 Complete the slide reflection after actual peer presentation feedback. No peer
 feedback currently exists. Review the AI-generated materials, verify references,
 practise the demo and timing, and keep the declaration and prompt history with
