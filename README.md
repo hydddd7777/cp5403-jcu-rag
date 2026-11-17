@@ -16,7 +16,7 @@ This repository is private. The assessor needs access to view or clone it.
 - 40 AI-authored questions with reference answers, evidence anchors and fixed splits.
 - 120 actual local model responses, scores, citation traces and timings.
 - Source code, unit tests, package lockfile and pinned model revisions.
-- English report source and qualitative audit. Office deliverables sit beside this folder.
+- English report source and qualitative audit. Office deliverables are provided separately through LearnJCU.
 
 ## Requirements
 
@@ -28,7 +28,7 @@ plus Python packages. No paid generation API key is required.
 
 ## Run on this computer
 
-Double-click `Run Demo.command`. It uses the already installed task environment
+If needed, run `chmod +x "Run Demo.command"` once, then double-click `Run Demo.command`. It uses the already installed task environment
 and downloaded model cache when they are present. Open http://localhost:8501.
 If the server is already running, use the existing page rather than launching twice.
 Closing the terminal stops that server. This local shortcut is not a portable environment.
