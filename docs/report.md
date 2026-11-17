@@ -3,11 +3,9 @@
 CP5403 Large Language Models
 Assessment 2 Individual Project
 
-Student name: [enter your English name]
-Student number: [enter your student number]
 Submission date: 27 November 2026
 
-Body word count approximately 3,469, excluding references and cover details.
+Body word count approximately 3,512, excluding references and cover details.
 
 
 
@@ -105,7 +103,7 @@ Data governance also constrains future use. The prototype uses public documents 
 
 This project delivers a working local RAG prototype and a reproducible comparison with direct generation and cross encoder reranking. On the fixed synthetic benchmark, retrieval improves the measured answer concept proxy, while reranking improves annotated evidence placement but lowers concept coverage relative to basic RAG. The application retains source provenance, exposes retrieved passages, distinguishes insufficient evidence, and records genuine inference outputs and timings. These features make its behaviour inspectable on a modest personal computer without relying on a proprietary generation API.
 
-The strongest limitation is the gap between proxy improvement and complete factual correctness. Qualitative inspection found unsupported restrictions and subject-specific inferences even when the central answer matched the reference concepts. The next evaluation priority is independent human review of full answers and citations, followed by experiments with structure aware chunking and answer verification. Peer presentation feedback was not available during this evaluation, so the technical findings do not establish an improvement arising from peer feedback.
+The strongest limitation is the gap between proxy improvement and complete factual correctness. Qualitative inspection found unsupported restrictions and subject-specific inferences even when the central answer matched the reference concepts. The next evaluation priority is independent human review of full answers and citations, followed by experiments with structure aware chunking and answer verification. Peer presentation feedback was not available at the time of preparation. Accordingly, no peer-driven improvement is claimed. A technical reflection instead supports retaining basic RAG as the main application: reranking raised the anchor hit count from 22 of 26 to 23 of 26, but concept coverage declined from 92.3% to 84.6%. This decision follows the benchmark evidence and must not be interpreted as a response to peer comments.
 
 ## References
 
