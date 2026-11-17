@@ -1,0 +1,42 @@
+{
+  "fingerprint": "5699b1f0853761408401199fe70b6e5a2d1c2d6f38e2b9d374b82e21131c82a9",
+  "input_hashes": {
+    "src/rag.py": "fe23f2c0bccd2cc80448af03a7afe8b3619fdd94de67067ea7200cc5b38892cb",
+    "data/evaluation/questions.json": "8e61e51b60678466f176fb292469388079b6680680c765672853ce45ea3e290c",
+    "data/sources.json": "2a10e962123e8b73bcb9c95a06458de07a2a6c64f10c681d894d3a9da850bfde"
+  },
+  "config": {
+    "chunk_words": 100,
+    "overlap_words": 20,
+    "candidates": 12,
+    "context_chunks": 3,
+    "min_cosine": 0.3,
+    "max_tokens": 160,
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+  "reranker": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "revisions": {
+    "mlx-community/Qwen2.5-1.5B-Instruct-4bit": "8b403126fc14f14cfc99bb4cfa72ecbc129ea677",
+    "sentence-transformers/all-MiniLM-L6-v2": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "cross-encoder/ms-marco-MiniLM-L6-v2": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+  },
+  "started_at": "2026-11-17T11:36:46.012797+00:00",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "machine": "arm64",
+  "packages": {
+    "mlx-lm": "0.32.2",
+    "mlx": "0.32.4",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.15.0",
+    "transformers": "5.23.0",
+    "numpy": "2.5.5"
+  },
+  "timing": "Warm model, sequential single-process wall time; includes retrieval and generation, excludes initialization",
+  "dataset": "AI-authored source-linked synthetic questions; no independent human validation",
+  "completed_at": "2026-11-17T11:38:04.792319+00:00",
+  "prediction_count": 120
+}

@@ -1,0 +1,5 @@
+Verification: 17 November 2026
+7 pytest tests passed.
+PASS: 4 source hashes, run inputs and 120 unique predictions.
+Report: 3537 approximate body words, 9 pages rendered and inspected.
+Presentation: 14 slides rendered and inspected; native table/chart validation passed.

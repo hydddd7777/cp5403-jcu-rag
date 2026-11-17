@@ -1,0 +1,24 @@
+[
+  {
+    "comparison": "rag minus baseline",
+    "n": 26,
+    "mean_difference": 0.40384615384615385,
+    "bootstrap95": [
+      0.23076923076923078,
+      0.5769230769230769
+    ],
+    "resamples": 5000,
+    "seed": 42
+  },
+  {
+    "comparison": "rerank minus rag",
+    "n": 26,
+    "mean_difference": -0.07692307692307693,
+    "bootstrap95": [
+      -0.23076923076923078,
+      0.057692307692307696
+    ],
+    "resamples": 5000,
+    "seed": 42
+  }
+]
