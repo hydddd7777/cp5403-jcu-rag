@@ -1,0 +1,50 @@
+[
+  {
+    "id": "special_consideration",
+    "title": "Special consideration",
+    "url": "https://www.jcu.edu.au/students/assessment-and-results/special-consideration",
+    "final_url": "https://www.jcu.edu.au/students/assessment-and-results/special-consideration",
+    "retrieved_at": "2026-11-17T11:05:27.926640+00:00",
+    "sha256": "0c88773df17836bcc9a12c6802ce5f9ce7996654824f0d4c226cb3af3e9cab0c",
+    "text_sha256": "bb6c8f5ae69b59d3524bb3fe04c60ccfe1016e9c3a8f57e139ee5b19682626d5",
+    "words": 671,
+    "scope": "assignment extensions, evidence, submission and late penalties",
+    "processing_note": "Selected assignment-related excerpts; original raw HTML retained unchanged."
+  },
+  {
+    "id": "special_procedure",
+    "title": "Special Consideration Procedure",
+    "url": "https://www.jcu.edu.au/policy/academic-governance/student-experience/special-consideration-procedure",
+    "final_url": "https://www.jcu.edu.au/policy/academic-governance/student-experience/special-consideration-procedure",
+    "retrieved_at": "2026-11-17T11:05:28.110734+00:00",
+    "sha256": "daf368b1b515596f1f3bcfb1efd76758f20a3ab3f15564076f6689ef68660b2a",
+    "text_sha256": "bf9c78820f720626d698d482d4eeddee2d71dc0f6c9c229bbe252ac6f4dd786e",
+    "words": 996,
+    "scope": "assignment extensions, evidence, submission and late penalties",
+    "processing_note": "Selected assignment-related excerpts; original raw HTML retained unchanged."
+  },
+  {
+    "id": "assessment_procedure",
+    "title": "Learning Outcomes and Assessment Procedure",
+    "url": "https://www.jcu.edu.au/policy/academic-governance/learning-and-teaching/learning-outcomes-and-assessment-procedure",
+    "final_url": "https://www.jcu.edu.au/policy/academic-governance/learning-and-teaching/learning-outcomes-and-assessment-procedure",
+    "retrieved_at": "2026-11-17T11:05:28.558490+00:00",
+    "sha256": "828924e55bfd2c565c6342b7703b19f7b20d3d42fc05181c51b6b0eb4e8c1437",
+    "text_sha256": "f5ec8b72c7219de2552ff2fe974ec716e218c1f9ced9d2e018ac6fb72b56feff",
+    "words": 114,
+    "scope": "assignment extensions, evidence, submission and late penalties",
+    "processing_note": "Selected assignment-related excerpts; original raw HTML retained unchanged."
+  },
+  {
+    "id": "submission_advice",
+    "title": "Assessment submission advice",
+    "url": "https://www.jcu.edu.au/learn/guides/assessment-advice",
+    "final_url": "https://www.jcu.edu.au/learn/guides/assessment-advice",
+    "retrieved_at": "2026-11-17T11:05:28.994881+00:00",
+    "sha256": "21eb24b2dab5195fe110d5cb0e2944a9f920faa98b59d30a2282a19f649c6b24",
+    "text_sha256": "ed489de1bffcb1676b4400a47bc132a06a22cc580d3bf5d4f4ae403a4922c9dd",
+    "words": 170,
+    "scope": "assignment extensions, evidence, submission and late penalties",
+    "processing_note": "Selected assignment-related excerpts; original raw HTML retained unchanged."
+  }
+]
